@@ -209,7 +209,7 @@ sensitive worker data at rest and in transit:
 
 ## Stretch goals (status)
 
-- **Voice-guided flow with TTS** — built. A fixed question sequence (no
+- **Voice-guided flow with TTS** — partially built. A fixed question sequence (no
   open-ended chat) at `/voice` reads each question aloud (browser TTS) and
   accepts spoken answers via the Web Speech API, with big on-screen buttons as
   a low-literacy fallback. Answers feed the same deterministic rule engine as
